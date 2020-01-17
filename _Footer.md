@@ -1,1 +1,1 @@
-MakeFile
+I showed an example of a static addition of the zlib library in version 1.2.11. This method has been checked in Linux, Cygwin, MinGW. Building using CMAKE and gcc / clang build are successful.
